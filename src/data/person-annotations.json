@@ -1,0 +1,716 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "personId": "person_01",
+      "observations": [
+        {
+          "id": "obs_mw7ok8l0_w28ti",
+          "masterTime": 4.215,
+          "cameraId": "cam3",
+          "pixel": [
+            0.7351,
+            0.3146
+          ],
+          "worldPosition": [
+            -1.417,
+            0,
+            -6.405
+          ],
+          "source": "manual",
+          "videoTime": 4.326
+        },
+        {
+          "id": "obs_mw7olpwp_hnbi9",
+          "masterTime": 5.365,
+          "cameraId": "cam2",
+          "pixel": [
+            0.6562,
+            0.8443
+          ],
+          "worldPosition": [
+            -1.488,
+            0,
+            -5.765
+          ],
+          "source": "manual",
+          "videoTime": 5.759
+        },
+        {
+          "id": "obs_mw7okhtf_zenyo",
+          "masterTime": 6.563,
+          "cameraId": "cam3",
+          "pixel": [
+            0.7088,
+            0.3333
+          ],
+          "worldPosition": [
+            -1.301,
+            0,
+            -4.503
+          ],
+          "source": "manual",
+          "videoTime": 6.674
+        },
+        {
+          "id": "obs_mw7oltpa_lxs39",
+          "masterTime": 6.901,
+          "cameraId": "cam2",
+          "pixel": [
+            0.5563,
+            0.6947
+          ],
+          "worldPosition": [
+            -1.41,
+            0,
+            -4.485
+          ],
+          "source": "manual",
+          "videoTime": 7.295
+        },
+        {
+          "id": "obs_mw7olwp5_pn1ae",
+          "masterTime": 8.219,
+          "cameraId": "cam2",
+          "pixel": [
+            0.509,
+            0.6013
+          ],
+          "worldPosition": [
+            -1.538,
+            0,
+            -3.366
+          ],
+          "source": "manual",
+          "videoTime": 8.613
+        },
+        {
+          "id": "obs_mw7op9e3_03elu",
+          "masterTime": 8.355,
+          "cameraId": "cam1",
+          "pixel": [
+            0.5581,
+            0.9813
+          ],
+          "worldPosition": [
+            -0.702,
+            0,
+            -3.072
+          ],
+          "source": "manual",
+          "videoTime": 8.355
+        },
+        {
+          "id": "obs_mw7opdpf_gbcck",
+          "masterTime": 9.134,
+          "cameraId": "cam1",
+          "pixel": [
+            0.5861,
+            0.9003
+          ],
+          "worldPosition": [
+            -0.555,
+            0,
+            -2.244
+          ],
+          "source": "manual",
+          "videoTime": 9.134
+        },
+        {
+          "id": "obs_mw7ophhj_85xjp",
+          "masterTime": 9.715,
+          "cameraId": "cam1",
+          "pixel": [
+            0.5861,
+            0.8941
+          ],
+          "worldPosition": [
+            -0.525,
+            0,
+            -2.185
+          ],
+          "source": "manual",
+          "videoTime": 9.715
+        },
+        {
+          "id": "obs_mw7okne4_h42hr",
+          "masterTime": 9.768,
+          "cameraId": "cam3",
+          "pixel": [
+            0.6913,
+            0.3801
+          ],
+          "worldPosition": [
+            -0.691,
+            0,
+            -2.303
+          ],
+          "source": "manual",
+          "videoTime": 9.879
+        },
+        {
+          "id": "obs_mw7opken_qlqcm",
+          "masterTime": 10.195,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6071,
+            0.8598
+          ],
+          "worldPosition": [
+            -0.514,
+            0,
+            -1.626
+          ],
+          "source": "manual",
+          "videoTime": 10.195
+        },
+        {
+          "id": "obs_mw7opnf0_80gpw",
+          "masterTime": 10.861,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6177,
+            0.8162
+          ],
+          "worldPosition": [
+            -0.346,
+            0,
+            -0.916
+          ],
+          "source": "manual",
+          "videoTime": 10.861
+        },
+        {
+          "id": "obs_mw7onu0z_07cbc",
+          "masterTime": 11.183,
+          "cameraId": "cam4",
+          "pixel": [
+            0.0201,
+            0.9844
+          ],
+          "worldPosition": [
+            -0.133,
+            0,
+            -1.238
+          ],
+          "source": "manual",
+          "videoTime": 20.75
+        },
+        {
+          "id": "obs_mw7opq1x_7zt86",
+          "masterTime": 11.841,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6107,
+            0.7508
+          ],
+          "worldPosition": [
+            0.264,
+            0,
+            0.246
+          ],
+          "source": "manual",
+          "videoTime": 11.841
+        },
+        {
+          "id": "obs_mw7optef_au65y",
+          "masterTime": 12.505,
+          "cameraId": "cam1",
+          "pixel": [
+            0.5984,
+            0.7321
+          ],
+          "worldPosition": [
+            0.611,
+            0,
+            0.518
+          ],
+          "source": "manual",
+          "videoTime": 12.505
+        },
+        {
+          "id": "obs_mw7q8wwo_ywirl",
+          "masterTime": 12.682,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6089,
+            0.7072
+          ],
+          "worldPosition": [
+            0.818,
+            0,
+            1.423
+          ],
+          "source": "manual",
+          "videoTime": 12.682
+        },
+        {
+          "id": "obs_mw7okukx_t3msz",
+          "masterTime": 12.788,
+          "cameraId": "cam3",
+          "pixel": [
+            0.6842,
+            0.5296
+          ],
+          "worldPosition": [
+            0.687,
+            0,
+            0.816
+          ],
+          "source": "manual",
+          "videoTime": 12.899
+        },
+        {
+          "masterTime": 13.361,
+          "cameraId": "cam4",
+          "pixel": [
+            0.1585,
+            0.9938
+          ],
+          "worldPosition": [
+            0.765,
+            0,
+            -0.569
+          ],
+          "source": "manual",
+          "videoTime": 22.928,
+          "id": "obs_mw7qd4tg_rk0e3"
+        },
+        {
+          "id": "obs_mw7q913t_a53e2",
+          "masterTime": 13.399,
+          "cameraId": "cam1",
+          "pixel": [
+            0.5949,
+            0.7196
+          ],
+          "worldPosition": [
+            0.812,
+            0,
+            0.798
+          ],
+          "source": "manual",
+          "videoTime": 13.399
+        },
+        {
+          "id": "obs_mw7q964v_jouf1",
+          "masterTime": 13.906,
+          "cameraId": "cam1",
+          "pixel": [
+            0.5949,
+            0.7196
+          ],
+          "worldPosition": [
+            0.812,
+            0,
+            0.798
+          ],
+          "source": "manual",
+          "videoTime": 13.906
+        },
+        {
+          "id": "obs_mw7q99mx_9h8kz",
+          "masterTime": 14.4,
+          "cameraId": "cam1",
+          "pixel": [
+            0.5914,
+            0.7228
+          ],
+          "worldPosition": [
+            0.81,
+            0,
+            0.651
+          ],
+          "source": "manual",
+          "videoTime": 14.4
+        },
+        {
+          "id": "obs_mw7olevy_p75zn",
+          "masterTime": 14.411,
+          "cameraId": "cam2",
+          "pixel": [
+            0.2882,
+            0.3925
+          ],
+          "worldPosition": [
+            0.253,
+            0,
+            1.621
+          ],
+          "source": "manual",
+          "videoTime": 14.805
+        },
+        {
+          "id": "obs_mw7q9d5m_1h7k7",
+          "masterTime": 14.805,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6124,
+            0.7259
+          ],
+          "worldPosition": [
+            0.525,
+            0,
+            0.915
+          ],
+          "source": "manual",
+          "videoTime": 14.805
+        },
+        {
+          "id": "obs_mw7q9g3v_7hbpw",
+          "masterTime": 15.113,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6159,
+            0.7228
+          ],
+          "worldPosition": [
+            0.522,
+            0,
+            1.064
+          ],
+          "source": "manual",
+          "videoTime": 15.113
+        },
+        {
+          "masterTime": 15.383,
+          "cameraId": "cam2",
+          "pixel": [
+            0.2777,
+            0.405
+          ],
+          "worldPosition": [
+            0.496,
+            0,
+            1.16
+          ],
+          "source": "manual",
+          "videoTime": 15.777,
+          "id": "obs_mw7qbtbc_0ve2e"
+        },
+        {
+          "id": "obs_mw7q9jco_5mbj7",
+          "masterTime": 15.649,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6177,
+            0.7196
+          ],
+          "worldPosition": [
+            0.541,
+            0,
+            1.191
+          ],
+          "source": "manual",
+          "videoTime": 15.649
+        },
+        {
+          "masterTime": 16.512,
+          "cameraId": "cam2",
+          "pixel": [
+            0.2777,
+            0.3988
+          ],
+          "worldPosition": [
+            0.467,
+            0,
+            1.374
+          ],
+          "source": "manual",
+          "videoTime": 16.906,
+          "id": "obs_mw7qby3g_aiz0o"
+        },
+        {
+          "masterTime": 18.571,
+          "cameraId": "cam2",
+          "pixel": [
+            0.283,
+            0.4019
+          ],
+          "worldPosition": [
+            0.394,
+            0,
+            1.273
+          ],
+          "source": "manual",
+          "videoTime": 18.965,
+          "id": "obs_mw7qc1yu_4gqgb"
+        },
+        {
+          "id": "obs_mw7omjxa_adofv",
+          "masterTime": 19.036,
+          "cameraId": "cam2",
+          "pixel": [
+            0.2795,
+            0.4112
+          ],
+          "worldPosition": [
+            0.496,
+            0,
+            0.957
+          ],
+          "source": "manual",
+          "videoTime": 19.43
+        },
+        {
+          "masterTime": 19.493,
+          "cameraId": "cam2",
+          "pixel": [
+            0.2847,
+            0.3956
+          ],
+          "worldPosition": [
+            0.332,
+            0,
+            1.5
+          ],
+          "source": "manual",
+          "videoTime": 19.887,
+          "id": "obs_mw7qc7g0_n0pse"
+        },
+        {
+          "id": "obs_mw7q9pre_2cpe0",
+          "masterTime": 20.243,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6422,
+            0.7415
+          ],
+          "worldPosition": [
+            0.001,
+            0,
+            0.971
+          ],
+          "source": "manual",
+          "videoTime": 20.243
+        },
+        {
+          "id": "obs_mw7oqrup_1lywb",
+          "masterTime": 20.402,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6159,
+            0.7352
+          ],
+          "worldPosition": [
+            0.374,
+            0,
+            0.717
+          ],
+          "source": "manual",
+          "videoTime": 20.402
+        },
+        {
+          "id": "obs_mw7q9tk4_n86yk",
+          "masterTime": 21.203,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6667,
+            0.8038
+          ],
+          "worldPosition": [
+            -0.742,
+            0,
+            -0.112
+          ],
+          "source": "manual",
+          "videoTime": 21.203
+        },
+        {
+          "id": "obs_mw7oom8i_a5wh6",
+          "masterTime": 21.498,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6685,
+            0.8567
+          ],
+          "worldPosition": [
+            -1.023,
+            0,
+            -0.968
+          ],
+          "source": "manual",
+          "videoTime": 21.498
+        },
+        {
+          "id": "obs_mw7q9wb9_1hbox",
+          "masterTime": 21.78,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6597,
+            0.8692
+          ],
+          "worldPosition": [
+            -0.999,
+            0,
+            -1.228
+          ],
+          "source": "manual",
+          "videoTime": 21.78
+        },
+        {
+          "id": "obs_mw7ootx5_4zij0",
+          "masterTime": 22.143,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6632,
+            0.9003
+          ],
+          "worldPosition": [
+            -1.146,
+            0,
+            -1.573
+          ],
+          "source": "manual",
+          "videoTime": 22.143
+        },
+        {
+          "id": "obs_mw7on1xx_dkkt3",
+          "masterTime": 22.351,
+          "cameraId": "cam2",
+          "pixel": [
+            0.4792,
+            0.5514
+          ],
+          "worldPosition": [
+            -1.562,
+            0,
+            -2.559
+          ],
+          "source": "manual",
+          "videoTime": 22.745
+        },
+        {
+          "id": "obs_mw7ooww1_kizgv",
+          "masterTime": 22.723,
+          "cameraId": "cam1",
+          "pixel": [
+            0.6527,
+            0.9844
+          ],
+          "worldPosition": [
+            -1.322,
+            0,
+            -2.439
+          ],
+          "source": "manual",
+          "videoTime": 22.723
+        },
+        {
+          "id": "obs_mw7on51p_7g03c",
+          "masterTime": 23.097,
+          "cameraId": "cam2",
+          "pixel": [
+            0.5441,
+            0.6636
+          ],
+          "worldPosition": [
+            -1.49,
+            0,
+            -4.167
+          ],
+          "source": "manual",
+          "videoTime": 23.491
+        },
+        {
+          "masterTime": 23.729,
+          "cameraId": "cam2",
+          "pixel": [
+            0.5563,
+            0.7103
+          ],
+          "worldPosition": [
+            -1.307,
+            0,
+            -4.609
+          ],
+          "source": "manual",
+          "videoTime": 24.123,
+          "id": "obs_mw7qck7i_sctrv"
+        },
+        {
+          "id": "obs_mw7on7d7_zcs34",
+          "masterTime": 23.858,
+          "cameraId": "cam2",
+          "pixel": [
+            0.5774,
+            0.7633
+          ],
+          "worldPosition": [
+            -1.204,
+            0,
+            -5.052
+          ],
+          "source": "manual",
+          "videoTime": 24.252
+        },
+        {
+          "id": "obs_mw7onamk_4bn5b",
+          "masterTime": 25.128,
+          "cameraId": "cam2",
+          "pixel": [
+            0.6545,
+            0.9689
+          ],
+          "worldPosition": [
+            -0.897,
+            0,
+            -6.217
+          ],
+          "source": "manual",
+          "videoTime": 25.522
+        }
+      ],
+      "visibility": [
+        {
+          "id": "vis_mw7pkhx5_fvk5g",
+          "masterTime": 4.33,
+          "cameraId": "cam1",
+          "state": "out-of-frame",
+          "source": "manual"
+        },
+        {
+          "id": "vis_mw7q3jae_s9faa",
+          "masterTime": 5.58,
+          "cameraId": "cam1",
+          "state": "observed",
+          "source": "manual"
+        },
+        {
+          "id": "vis_mw7pkc5o_2i949",
+          "masterTime": 23.5,
+          "cameraId": "cam1",
+          "state": "observed",
+          "source": "manual"
+        },
+        {
+          "id": "vis_mw7pkdll_mhkid",
+          "masterTime": 24.25,
+          "cameraId": "cam1",
+          "state": "observed",
+          "source": "manual"
+        },
+        {
+          "id": "vis_mw7pkggc_e5tms",
+          "masterTime": 24.956,
+          "cameraId": "cam2",
+          "state": "observed",
+          "source": "manual"
+        },
+        {
+          "id": "vis_mw7pkf1d_yz5my",
+          "masterTime": 25.35,
+          "cameraId": "cam1",
+          "state": "out-of-frame",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "syncOffsets": {
+    "cam1": 0,
+    "cam2": 0.394,
+    "cam3": 0.111,
+    "cam4": 9.567
+  }
+}
