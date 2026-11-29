@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.zip
+/11_8_2026.glb
+
+# reconstruction experiment outputs (derived frames, masks, splats)
+experiments/reconstruction/data/
+
+# derived footage of real people (regenerate with experiments/reconstruction/segmentation/export_sprites.py)
+public/reconstruction/
+
+# secrets
+.env
+.env.*
+!.env.example
